@@ -5,7 +5,7 @@
 1. Install go. https://golang.org/doc/install
 1. Install tor. Follow instructions on https://torproject.org for tor v3 on debian, including adding apt-transport-https and torproject signing key.
 1. Install lnd. https://github.com/lightningnetwork/lnd/blob/master/docs/INSTALL.md
-1. Install mariadb. `sudo apt install mariadb-server`
+1. (This step and the subsequent 2 are only temporarily relevant. They are being deprecated by moving storage from a database to the file system.) Install mariadb. `sudo apt install mariadb-server`
 1. Configure database. `sudo mysql -u root` `create database audiostrike;` `grant all privileges on music.* to audiostrike@'%' identified by 'CHANGE_THIS_TO_YOUR_SECRET_DB_PASSWORD'` `grant all privileges on music.* to audiostrike@'localhost' identified by 'CHANGE_THIS_TO_YOUR_SECRET_DB_PASSWORD'`
 1. Get mysql for go. `go get github.com/go-sql-driver/mysql`
 1. Get gorilla/mux for go. `get github.com/gorilla/mux`
