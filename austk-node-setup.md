@@ -6,9 +6,6 @@
 1. Install tor. Follow instructions on https://torproject.org for tor v3 on debian, including adding apt-transport-https and torproject signing key.
 1. Install lnd. https://github.com/lightningnetwork/lnd/blob/master/docs/INSTALL.md
 1. Configure lnd to use tor. https://wiki.ion.radar.tech/tutorials/nodes/tor
-1. (This step and the subsequent 2 are only temporarily relevant. They are being deprecated by PR https://github.com/Audiostrike/music/pull/10 which moves storage from a database to the file system. This and the next step should be used only until that branch is merged.) Install mariadb. `sudo apt install mariadb-server`
-1. Configure database. `sudo mysql -u root` `create database audiostrike;` `grant all privileges on music.* to audiostrike@'%' identified by 'CHANGE_THIS_TO_YOUR_SECRET_DB_PASSWORD'` `grant all privileges on music.* to audiostrike@'localhost' identified by 'CHANGE_THIS_TO_YOUR_SECRET_DB_PASSWORD'`
-1. Get mysql for go. `go get github.com/go-sql-driver/mysql`
 1. Get gorilla/mux for go. `get github.com/gorilla/mux`
 1. Get id3-go. `go get github.com/mikkyang/id3-go`
 1. Install protoc.
