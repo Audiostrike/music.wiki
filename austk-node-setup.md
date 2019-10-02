@@ -18,4 +18,4 @@
 1. Get faiface/beep. `go get github.com/faiface/beep`
 1. Get austk. `go get github.com/audiostrike/music`
 1. Build the protobufs. `cd github.com/audiostrike/music && protoc --go_out=plugins=grpc:. pkg/art/art.proto && go build cmd/austk/austk.go`
-1. Initialize the austk database and add an mp3 that you the artist created and own. `./austk -dbinit -dbuser audiostrike -dbpass "..." -tlscert ~/.lnd/tls.cert -add some-tagged.mp3 -play`
+1. Add an mp3 that you the artist created and own. `./austk ---add some-tagged.mp3 --play`
