@@ -5,6 +5,7 @@
 1. Install git. `sudo apt install git-all`
 1. Install make and other build essentials. `sudo apt install build-essential`
 1. Install go. https://golang.org/doc/install
+1. Install the `dirmngr` package to verify signatures from the Tor Project. `sudo apt-get install dirmngr --install-recommends` 
 1. Install tor. Follow instructions on https://torproject.org for tor v3 on debian, including adding apt-transport-https and torproject signing key.
 1. Install lnd. https://github.com/lightningnetwork/lnd/blob/master/docs/INSTALL.md
 1. Configure lnd to use tor. https://wiki.ion.radar.tech/tutorials/nodes/tor
