@@ -1,5 +1,7 @@
 1. Setup bitcoind on a VM, e.g. with Pierre Rochard's node launcher.
 1. Provision a VM with OS: Debian stretch 9.2.1, ram: 3072, disk: 30 GiB
+1. Install `sudo`: (logged in as root) `apt install sudo`
+1. Give the developer account `sudo` permission. (logged in as root) `adduser developer sudo` (replacing "developer" with the developer account name), then log out of all developer sessions (may require reboot) and log back in as the developer account.
 1. Install git. `sudo apt install git-all`
 1. Install make and other build essentials. `sudo apt install build-essential`
 1. Install go. https://golang.org/doc/install
